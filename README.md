@@ -50,7 +50,7 @@
 4. 确认安装即可
 
 ### 第三步：开始使用
-1. 访问 [京东订单回收站](https://order.jd.com/center/recycle.action)网站
+1. 访问 [京东订单回收网站](https://order.jd.com/center/recycle.action)
 2. 脚本自动启动并显示进度面板
 3. 坐等订单自动清理完成
 
